@@ -1,0 +1,96 @@
+{
+  "app": "piso-tracker",
+  "exportedAt": "2026-12-06T14:26:11.644Z",
+  "state": {
+    "version": 1,
+    "createdAt": "2026-12-06",
+    "weekStart": "2026-12-07",
+    "settings": {
+      "allowance": 1000,
+      "schoolDays": 5,
+      "buffer": 50,
+      "theme": "auto",
+      "reduceMotion": false,
+      "largeText": false
+    },
+    "categories": [
+      {
+        "id": "c_lunch",
+        "name": "Canteen lunch",
+        "type": "needs",
+        "amount": 80
+      },
+      {
+        "id": "c_ice",
+        "name": "Tube ice",
+        "type": "needs",
+        "amount": 5
+      },
+      {
+        "id": "c_ulam",
+        "name": "Ulam for dinner",
+        "type": "needs",
+        "amount": 250
+      },
+      {
+        "id": "c_fare",
+        "name": "Fare",
+        "type": "needs",
+        "amount": 200
+      },
+      {
+        "id": "c_school",
+        "name": "School needs",
+        "type": "needs",
+        "amount": 50
+      },
+      {
+        "id": "c_savings",
+        "name": "Savings",
+        "type": "savings",
+        "amount": 200
+      },
+      {
+        "id": "c_wants",
+        "name": "Wants",
+        "type": "wants",
+        "amount": 145
+      }
+    ],
+    "expenses": [
+      {
+        "id": "mxbxmeb0m0rjj",
+        "amount": 100,
+        "catId": "c_fare",
+        "note": "pauwi dorm",
+        "date": "2026-12-07",
+        "createdAt": 1796567027436
+      },
+      {
+        "id": "mxbxmn6am7kfj",
+        "amount": 200,
+        "catId": "c_savings",
+        "note": "saved",
+        "date": "2026-12-07",
+        "createdAt": 1796567038930
+      }
+    ],
+    "goals": [],
+    "history": [
+      {
+        "start": "2026-11-30",
+        "end": "2026-12-06",
+        "allowance": 900,
+        "spent": 0,
+        "saved": 0,
+        "score": 100,
+        "bestCat": {
+          "name": "Ulam for dinner",
+          "left": 250
+        },
+        "worstCat": null
+      }
+    ],
+    "noSpendDates": []
+  }
+}
